@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beautiful Flower Bouquet 💐</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe1ef, #f9c6e5, #d9c5ff);
+    overflow: hidden;
+    font-family: cursive;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px white;
+}
+
+.bouquet {
+    position: relative;
+    width: 400px;
+    height: 480px;
+    margin: auto;
+}
+
+.flower {
+    position: absolute;
+    font-size: 75px;
+    animation: sway 3s ease-in-out infinite alternate;
+    filter: drop-shadow(2px 5px 4px #aa558855);
+}
+
+.f1 { top: 15px; left: 145px; font-size: 90px; }
+.f2 { top: 75px; left: 45px; font-size: 85px; }
+.f3 { top: 65px; right: 35px; font-size: 90px; }
+.f4 { top: 155px; left: 100px; font-size: 85px; }
+.f5 { top: 145px; right: 85px; font-size: 85px; }
+.f6 { top: 5px; left: 45px; font-size: 65px; }
+.f7 { top: 5px; right: 35px; font-size: 70px; }
+.f8 { top: 210px; left: 165px; font-size: 80px; }
+
+@keyframes sway {
+    from { transform: rotate(-7deg); }
+    to { transform: rotate(7deg); }
+}
+
+.leaves {
+    position: absolute;
+    top: 230px;
+    left: 65px;
+    width: 270px;
+    height: 150px;
+    color: #228b48;
+    font-size: 48px;
+    letter-spacing: 8px;
+}
+
+.wrapper {
+    position: absolute;
+    bottom: 0;
+    left: 55px;
+    width: 290px;
+    height: 230px;
+    background: linear-gradient(130deg, #ffb6c1, #ff69b4, #c8509c);
+    clip-path: polygon(10% 0, 90% 0, 100% 100%, 50% 75%, 0 100%);
+    border: 3px solid white;
+    filter: drop-shadow(0 5px 8px #8d326c);
+}
+
+.wrapper::before {
+    content: "✦  ✧  ✦";
+    position: absolute;
+    top: 65px;
+    left: 55px;
+    color: white;
+    font-size: 28px;
+}
+
+.ribbon {
+    position: absolute;
+    bottom: 100px;
+    left: 165px;
+    font-size: 75px;
+    color: #fff0a6;
+    z-index: 5;
+    text-shadow: 2px 3px 3px #b84c7c;
+}
+
+.message {
+    color: #a02368;
+    font-size: 23px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.heart {
+    color: #ff247c;
+    animation: beat 1s infinite alternate;
+    display: inline-block;
+}
+
+@keyframes beat {
+    to { transform: scale(1.3); }
+}
+
+@media(max-width: 450px) {
+    .bouquet {
+        transform: scale(.85);
+        transform-origin: top center;
+    }
+    h1 { font-size: 29px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌸 A Beautiful Bouquet 🌸</h1>
+
+    <div class="bouquet">
+
+        <!-- Colourful Flowers -->
+        <div class="flower f1">🌻</div>
+        <div class="flower f2">🌹</div>
+        <div class="flower f3">🌺</div>
+        <div class="flower f4">🌷</div>
+        <div class="flower f5">🌼</div>
+        <div class="flower f6">💐</div>
+        <div class="flower f7">🌸</div>
+        <div class="flower f8">🌹</div>
+
+        <!-- Green Leaves -->
+        <div class="leaves">🌿🍃🌿🍃</div>
+
+        <!-- Bouquet Wrapping -->
+        <div class="wrapper"></div>
+
+        <!-- Ribbon -->
+        <div class="ribbon">🎀</div>
+
+    </div>
+
+    <div class="message">
+        Made with <span class="heart">♥</span> and lots of love!
+    </div>
+
+</div>
+
+</body>
+</html>
